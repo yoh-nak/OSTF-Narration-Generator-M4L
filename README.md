@@ -1,6 +1,61 @@
-# OSTF Narration Generator
+# OSTF Narration Generator for Max for Live
+
+**Version 2.0 — Final Release / Development Discontinued**
 
 **Multilingual Text-to-Speech Narration for Ableton Live**
+
+> [!IMPORTANT]
+> **Development of OSTF Narration Generator for Max for Live has officially ended. Version 2.0 is the final release, and the project has transitioned to OSTF Studio.**
+>
+> This device remains available as a legacy reference implementation of OSTF-based multilingual narration. No further feature updates or compatibility improvements are planned for the Max for Live version.
+>
+> **The Open Song Timeline Format (OSTF) itself is not being discontinued.** Development of the format and the broader music production ecosystem continues.
+
+## The Next Chapter — OSTF Studio
+
+OSTF Studio is the successor to my OSTF-based Max for Live music production tools. It is an independent, AI-oriented digital audio workstation designed around the Open Song Timeline Format (OSTF), with the aim of bringing composition, arrangement, editing, playback, and production into a unified environment.
+
+Rather than maintaining separate devices for song editing, instrumental arrangements, vocal generation, and narration, the project is moving toward a common architecture in which musical structure, lyrics, MIDI performances, audio material, and production decisions can be managed together.
+
+The vision for OSTF Studio is to combine the flexibility of an open musical data format with the capabilities of a dedicated music production environment. Its development direction includes support for modern OSTF specifications and project packages, advanced timeline and arrangement workflows, instrument and effect plugin integration, improved audio processing, and AI-assisted music creation. This architecture also provides a foundation for exploring more integrated speech, narration, and vocal production workflows in the future.
+
+The official OSTF Studio repository is the central place to discover the project, follow its development, read technical information, and share feedback. If you are interested in the future of open and interoperable music production, please consider giving the project a GitHub Star.
+
+**[Visit the official OSTF Studio GitHub repository](https://github.com/yoh-nak/OSTF-Studio)**
+
+### Explore OSTF Studio
+
+The [OSTF Studio Releases page](https://github.com/yoh-nak/OSTF-Studio/releases) is the place to find published builds and their release notes, including installation requirements, supported features, and known limitations. Please review the information for your platform before trying a build.
+
+The transition to OSTF Studio refers to the continuation of the project's development direction and underlying concepts. It does not mean that this Max for Live device, its operating system TTS integration, or all of its narration features have already been ported into OSTF Studio. The Studio repository and its release notes describe the current implementation.
+
+### Why Development Is Moving Beyond Max for Live
+
+OSTF Narration Generator was created to demonstrate how structured OSTF lyrics could be interpreted as spoken audio using the speech engines already installed on a computer. It served as a useful experiment in connecting an open musical data format, local speech synthesis, and Ableton Live.
+
+However, OSTF has evolved substantially since the development of this device. The existing Max for Live implementation was designed around earlier OSTF workflows and is not designed to take full advantage of the broader capabilities introduced in OSTF 5.x, including packaged projects, take management, and more integrated production workflows.
+
+There are also practical limits to the current implementation's sound quality, expressiveness, timing control, platform compatibility, and audio workflow. In particular, its speech quality and voice availability depend on the operating system's accessible TTS engines and installed voices. These are limitations of this implementation and its speech backends, not an assertion that Max for Live itself necessarily reduces audio fidelity.
+
+A dedicated production environment offers greater architectural flexibility for managing generated speech as audio material, placing narration within a musical timeline, exploring alternative speech synthesis backends, and coordinating speech with other production tools. These are areas for future exploration, not a commitment to a particular speech provider or a claim of features already available in OSTF Studio.
+
+For these reasons, development resources are now focused on OSTF Studio rather than further expanding the legacy Max for Live device.
+
+## Support Independent Development — Buy Me a Coffee
+
+OSTF Narration Generator, OSTF Vocal Generator, OSTF Editor, OSTF Player, and my other Max for Live devices have been developed independently and shared with the music production community.
+
+Building OSTF Studio requires considerably more development resources than maintaining individual devices. Audio-engine development, plugin compatibility, cross-platform testing, AI integration, documentation, and the continued evolution of the OSTF specification all require sustained effort.
+
+If this device or any of my other tools has been useful to you, or if you would like to help build a more open and interoperable music production ecosystem, please consider supporting the project through **[Buy Me a Coffee](https://buymeacoffee.com/yohsukenak)**.
+
+Every contribution helps sustain the independent development of OSTF Studio and the Open Song Timeline Format. GitHub Stars, constructive feedback, and sharing the project with other musicians and developers are also appreciated.
+
+Thank you to everyone who has explored, used, and supported my Max for Live devices.
+
+---
+
+## About OSTF Narration Generator v2.0
 
 OSTF Narration Generator is a Max for Live Audio Effect that generates spoken narration from text or lyrics imported from Open Song Timeline Format (OSTF).
 
@@ -194,7 +249,7 @@ Additional voices may be available through macOS speech or accessibility setting
 
 The voice selection and audio generation behavior may differ from Windows.
 
-**macOS support has been implemented but has not yet been verified on a physical Mac with Ableton Live. Community testing is welcome.**
+**macOS support was implemented but was not verified on a physical Mac with Ableton Live before development ended. No further official validation or compatibility updates are planned for this legacy device.**
 
 ### Voice Availability
 
@@ -262,9 +317,9 @@ An external cloud speech synthesis subscription is not required for the intended
 
 **The device's audio generation capabilities depend on the operating system and installed speech voices.**
 
-## Limitations
+## Known Limitations of the Final Release
 
-OSTF Narration Generator is a reference implementation of OSTF-based narration technology.
+OSTF Narration Generator remains a reference implementation of OSTF-based narration technology. The limitations below describe the final Max for Live release, not a roadmap of planned device updates.
 
 Known limitations include:
 
@@ -277,7 +332,7 @@ Known limitations include:
 - Target-duration accuracy depending on the selected speech engine
 - Limited synchronization with complex tempo and time-signature automation
 - Compatibility depending on the structure of imported OSTF files
-- macOS implementation awaiting real-world testing
+- macOS implementation not verified in a physical Ableton Live host before development ended
 
 The device is not a speech translation tool.
 
@@ -291,7 +346,7 @@ This project demonstrates how OSTF can be combined with operating system text-to
 
 Developers are encouraged to explore alternative speech synthesis engines and extend the concept.
 
-Possible improvements include:
+Potential directions for independent implementations and future exploration of OSTF-based narration include:
 
 - More natural neural TTS
 - Additional voice providers
@@ -305,7 +360,7 @@ Possible improvements include:
 - More consistent voice behavior across operating systems
 - Standalone OSTF-based narration applications
 
-The goal is not necessarily to extend this exact Max for Live device.
+These ideas are not a development roadmap for OSTF Narration Generator v2.0. Development of this Max for Live device has ended. The broader OSTF project continues through OSTF Studio, and independent implementations remain welcome.
 
 Independent applications using OSTF as a common format for musical timelines, lyrics, and speech are also welcome.
 
@@ -325,25 +380,29 @@ This independence and interoperability are central to the OSTF concept.
 
 ## Project Information
 
-- **Version:** 2.0
-- **Status:** Multilingual Reference Implementation
+- **Version:** 2.0 (final release)
+- **Status:** Development Discontinued / Legacy Multilingual Reference Implementation
+- **Successor Project:** [OSTF Studio](https://github.com/yoh-nak/OSTF-Studio)
 - **Platform:** Ableton Live / Max for Live / Windows / macOS
 - **Device Type:** Max Audio Effect
 - **Languages:** Determined by installed operating system TTS voices
 - **Voices:** Selected from available system voices
 - **Speech Engine:** Automatically selected according to the operating system
-- **macOS Testing:** Implementation available; real-world validation pending
+- **macOS Testing:** Implementation available; real-world host validation not completed
+- **Future Compatibility:** No further updates planned; compatibility with future Live, Max, Node for Max, and operating system releases is not guaranteed
 
-## Links
+## Project Links and Support
 
-**Open Song Timeline Format 3.0**
+For the original specification associated with this reference implementation, see the [Open Song Timeline Format 3.0 repository](https://github.com/yoh-nak/Open-Song-Timeline-Format-3.0).
 
-https://github.com/yoh-nak/Open-Song-Timeline-Format-3.0
+For the next generation of OSTF-based music production tools, follow the [OSTF Studio project](https://github.com/yoh-nak/OSTF-Studio). Its repository is the main destination for future development information, with downloadable builds and release notes available through its Releases page when published.
 
-**Developer — yoh-nak**
+If you would like to support this independent work and the continued evolution of OSTF, please consider contributing through **[Buy Me a Coffee](https://buymeacoffee.com/yohsukenak)**. Your support is greatly appreciated.
 
-https://github.com/yoh-nak
+## Author
+
+**Yohsuke Nakano** — [GitHub / yoh-nak](https://github.com/yoh-nak)
 
 ---
 
-*An OSTF-based multilingual narration experiment connecting operating system speech synthesis with music production workflows in Ableton Live.*
+*OSTF Narration Generator v2.0 remains an example of how structured song information can be interpreted as spoken narration. Development of this Max for Live device has ended, but the future of the OSTF music production ecosystem continues with OSTF Studio.*
